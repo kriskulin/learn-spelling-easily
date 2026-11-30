@@ -27,7 +27,7 @@ export default function App() {
       }
 
       const genAI = new GoogleGenerativeAI(apiKey);
-      const model = genAI.getGenerativeModel({ model: "gemini-1.5-flash" });
+      const model = genAI.getGenerativeModel({ model: "gemini-flash-lite-latest" });
 
       const prompt = `Act as a teacher for a child. Analyze the word "${word}". Return ONLY a JSON object with this exact structure:
       {
